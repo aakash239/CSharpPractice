@@ -1,6 +1,6 @@
 namespace HRAdministrationAPI
 {
-    public class EmpolyeeBase : IEmployee
+    public class EmployeeBase : IEmployee
     {
         public int Id { get; set; }
         public required string FirstName { get; set; }
