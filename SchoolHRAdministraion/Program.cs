@@ -17,6 +17,8 @@ class Program
          }
 
          Console.WriteLine($"Total Annual Salaries (including bonus): {totalSalaries}");
+
+         Console.WriteLine($"Total Annual Salaries (including bonus) Using Linq: {employees.Sum(e => e.Salary)}");
     }
 
     public static void seedData(List <IEmployee> employees)
